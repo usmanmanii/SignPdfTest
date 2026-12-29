@@ -2,9 +2,11 @@
   "name": "sign-pdf-example",
   "version": "0.0.0",
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "ng": "ng",
-    "start": "node init && ng serve",
-    "build": "node init && ng build",
+    "start": "ng serve",
+    "build": "ng build",
     "sign-pdf-example": "ng sign-pdf-example",
     "lint": "ng lint",
     "e2e": "ng e2e"
