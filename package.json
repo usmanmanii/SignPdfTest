@@ -2,6 +2,8 @@
   "name": "sign-pdf-example",
   "version": "0.0.0",
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
